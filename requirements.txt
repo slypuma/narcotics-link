@@ -1,0 +1,7 @@
+torch==2.0.1
+dgl==1.1.2
+numpy==1.23.5
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4

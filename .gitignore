@@ -1,0 +1,14 @@
+# Raw data must never be committed
+data/
+*.csv.bak
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment / OS
+.venv/
+.env
+.DS_Store
+Thumbs.db
